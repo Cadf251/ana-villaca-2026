@@ -1,0 +1,19 @@
+:root {
+  --op-surface: 80%;
+  --op-overlay: 75%;
+  --op-mid: 50%;
+  --op-soft: 25%;
+  --op-ghost: 10%;
+
+  @mixin color($name, $value) {
+    --color-#{$name}: #{$value};
+  }
+
+  @mixin mix($name, $op-name) {
+    --color-#{$name}-#{$op-name}: color-mix(in srgb, var(--color-#{$name}) var(--op-#{$op-name}), #0000);
+  }
+
+  @include color("neutral-000", #000);
+
+  --font-primary: "verdana", system-ui, sans-serif;
+}

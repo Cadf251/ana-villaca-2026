@@ -1,0 +1,18 @@
+@use "../base/util" as *;
+@use "../base/root";
+
+.btn {
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  width: fit-content;
+  transition: all .5s ease;
+  
+  // &:hover {
+
+  // }
+
+  // &:focus {
+    
+  // }
+}

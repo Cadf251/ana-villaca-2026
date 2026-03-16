@@ -1,0 +1,10 @@
+$import: "../fonts/";
+
+@mixin font($family, $path, $weight) {
+  @font-face {
+    font-family: $family;
+    src: url("#{$import}#{$path}") format("woff2");
+    font-weight: $weight;
+    font-display: swap;
+  }
+}

@@ -1,0 +1,27 @@
+@use "util" as *;
+
+.content {
+  display: flex;
+  gap: $gap-md;
+  flex-direction: column;
+}
+
+.c--center {
+  align-items: center;
+  justify-content: center;
+}
+
+.c--row {
+  flex-direction: row;
+}
+
+.gap--xl { gap: $gap-xl; }
+.gap--bg { gap: $gap-bg; }
+.gap--md { gap: $gap-md; }
+.gap--sm { gap: $gap-sm; }
+.gap--tn { gap: $gap-tn; }
+
+.text-container {
+  display: grid;
+  gap: 16px;
+}

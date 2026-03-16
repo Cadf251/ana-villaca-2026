@@ -1,0 +1,46 @@
+@use "../base/util" as *;
+
+.form {
+  display: grid;
+  gap: 16px;
+}
+
+.form-field {
+  display: grid;
+  gap: 8px;
+}
+
+.input {
+  // font-family: var(--font-secondary);
+  // background-color: var(--color-neutral-900);
+  // border: 1.6px solid var(--color-neutral-900);
+  // border-radius: 8px;
+  // padding: 10px;
+
+  width: 100%;
+  font-size: 1em;
+
+  transition: border .5s ease;
+
+  // &:hover {
+  //   border: 1.6px solid var(--color-neutral-100);
+  // }
+
+  // &:focus {
+  //   outline: 1.6px solid var(--color-gold-800) !important;
+  //   border: 1.6px solid var(--color-gold-500) !important;
+  // }
+}
+
+label {
+  // font-family: var(--font-secondary);
+  // padding: 4px;
+  // border-radius: 8px;
+
+  width: 100%;
+  transition: background-color .5s ease;
+
+  // &:hover {
+
+  // }
+}

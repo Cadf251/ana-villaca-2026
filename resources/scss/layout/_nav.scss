@@ -1,0 +1,51 @@
+@use "../base/util" as *;
+
+.nav {
+  width: 100%;
+  padding: 16px 5% 16px 5%;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  & > * {
+    display: flex;
+    gap: 16px;
+  }
+
+  &__bar {
+    display: none;
+  }
+
+  img {
+    height: 50px;
+    width: auto;
+  }
+}
+
+@include mobile {
+  .nav {
+    &__bar {
+      display: flex;
+    }
+
+    &__links {
+      position: absolute;
+      right: 0;
+      top: 100%;
+      gap: 16px;
+
+      display: flex;
+      flex-direction: column;
+
+      text-align: center;
+
+      padding: 24px;
+
+      opacity: 0;
+      user-select: none;
+      pointer-events: none;
+      transition: opacity .5s ease;
+    }
+  }
+}

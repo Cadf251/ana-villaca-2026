@@ -13,7 +13,23 @@
     --color-#{$name}-#{$op-name}: color-mix(in srgb, var(--color-#{$name}) var(--op-#{$op-name}), #0000);
   }
 
+  @include color("neutral-1000", #fff);
+  @include color("neutral-900", #F5F6F6);
+  @include color("neutral-300", #555555);
+  @include color("neutral-200", #333333);
+  @include color("neutral-100", #171717);
   @include color("neutral-000", #000);
 
-  --font-primary: "verdana", system-ui, sans-serif;
+  @include mix("neutral-1000", "surface");
+  @include mix("neutral-1000", "overlay");
+  @include mix("neutral-000", "soft");
+
+  @include color("bordo", #4D1317);
+  @include color("bordo-dark", #2A0A0D);
+  @include color("terracota", #AA7328);
+  @include color("bege-1000", #E1D0C3);
+  @include color("bege-900", #D3C0B1);
+
+  --font-primary: "Roboto Condensed", system-ui, sans-serif;
+  --font-secondary: "Montserrat", system-ui, sans-serif;
 }

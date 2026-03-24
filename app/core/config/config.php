@@ -4,7 +4,7 @@
 use Cadud\Helpers\Support\GenerateLog;
 
 // Settings
-// $useDbConn = false;
+$useDbConn = true;
 // $useMailer = false;
 
 // Other

@@ -20,7 +20,7 @@ ini_set("display_errors", 1);
 require APP_ROOT . "/app/core/config/config.php";
 
 define("IS_LOCAL", ($_SERVER["HTTP_HOST"] === $_ENV["LOCALHOST_NAME"]));
-define("ASSET_VERSION", IS_LOCAL ? mt_rand() : $ENV["PROJECT_VERSION"] ?? "1.0.0");
+define("ASSET_VERSION", IS_LOCAL ? mt_rand() : $_ENV["PROJECT_VERSION"] ?? "1.0.0");
 
 if (IS_LOCAL) require APP_ROOT . "/app/core/config/local.php";
 else require APP_ROOT . "/app/core/config/web.php";

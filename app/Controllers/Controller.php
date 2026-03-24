@@ -2,6 +2,7 @@
 
 namespace App\Controllers;
 
+use App\Repositories\TextRepository;
 use Cadud\Helpers\Html\LoadLayout;
 
 abstract class Controller
@@ -19,6 +20,14 @@ abstract class Controller
 
   public static function home()
   {
+    $repo = new TextRepository();
+   
+    // $repo->update();
+
+    $texts = $repo->getForView();
+
+    $GLOBALS["texts"] = $texts;
+
     $view = [
       "name" => "home",
       "head" => [

@@ -8,3 +8,9 @@ $import: "../fonts/";
     font-display: swap;
   }
 }
+
+@include font("Roboto Condensed", "roboto/RobotoCondensed-Medium.woff2", 500);
+@include font("Roboto Condensed", "roboto/RobotoCondensed-Regular.woff2", 400);
+
+@include font("Montserrat", "Montserrat-Medium.woff2", 500);
+@include font("Montserrat", "Montserrat-Regular.woff2", 500);

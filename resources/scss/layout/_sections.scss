@@ -3,10 +3,48 @@
 .main {
   min-height: 100dvh;
   justify-content: center;
+  padding: calc(3% + 80px) 3% 3% 3% !important;
+  position: relative;
+
+  &__content {
+    @include w(7);
+    padding: 56px;
+    background-color: var(--color-bordo);
+    border-radius: 8px;
+    color: var(--color-neutral-1000);
+    z-index: 10;
+  }
+
+  p {
+    color: var(--color-neutral-1000-surface);
+    font-family: var(--font-secondary);
+  }
 }
 
-.main, .section, .footer {
-  @include section(40px 40px);
+.main__bg,
+.why__bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.main,
+.section {
+  @include section(5% 7.5%);
+}
+
+.section:not(.section--bordo) {
+  background-color: var(--color-bege-1000);
+
+  .titulo {
+    color: var(--color-bordo);
+  }
+
+  p {
+    color: var(--color-neutral-200);
+  }
 }
 
 .section--center {
@@ -21,22 +59,117 @@
     align-items: center;
     justify-content: center;
   }
+
+  .separator {
+    display: flex;
+    justify-self: center;
+  }
 }
 
 .section--row {
   flex-direction: row;
 }
 
-@include mobile {
-  .main, .section {
-    padding: 5% 16px;
+.section--bordo {
+  background-color: var(--color-bordo);
 
-    & > * {
+  color: var(--color-neutral-1000);
+
+  p {
+    color: var(--color-neutral-1000-surface);
+  }
+}
+
+.section--bit-darker {
+  background-color: var(--color-bege-900) !important;
+}
+
+.card-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 32px;
+}
+
+.btn-wrapper {
+  display: flex;
+  gap: 16px;
+}
+
+.about {
+  &__content {
+    justify-content: center;
+  }
+
+  &__img {
+    border-radius: 8px;
+  }
+}
+
+.section--why {
+  position: relative;
+  padding: 5% 10%;
+
+  .titulo {
+    color: var(--color-neutral-1000) !important;
+    text-shadow: 0 0 20px #000;
+  }
+
+  > * {
+    &:not(.why__bg) {
+      z-index: 10;
+    }
+  }
+}
+
+.certificados {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+  justify-content: center;
+  gap: 24px;
+
+  img {
+    height: 128px;
+    width: 128px;
+    object-fit: contain;
+  }
+}
+
+@include mobile {
+  .main,
+  .section {
+    padding: 48px 16px;
+
+    &>* {
       width: 100%;
+    }
+
+    p {
+      text-align: justify;
+      hyphens: auto;
     }
   }
 
-  .section--row {
+  .main {
+    min-height: calc(100vh + 80px);
+  }
+
+  .main__content {
+    padding: 32px 16px;
+  }
+
+  .section--row, .btn-wrapper {
     flex-direction: column;
+  }
+
+  .btn-wrapper {
+    align-items: center;
+    & > * {
+      width: 75% !important;
+    }
+  }
+
+  .card-container {
+    grid-template-columns: 1fr;
   }
 }

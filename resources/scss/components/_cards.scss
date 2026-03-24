@@ -1,0 +1,74 @@
+@use "../base/util" as *;
+
+.card {
+  display: flex;
+  padding: 40px;
+  flex-direction: column;
+  gap: 24px;
+  border-radius: 8px;
+
+  strong {
+    color: var(--color-bordo);
+  }
+
+  &--service {
+    background: var(--color-bege-900);
+
+    align-items: flex-start;
+
+    & > svg {
+      background: var(--color-terracota);
+      width: 64px;
+      height: 64px;
+      padding: 16px;
+      border-radius: 8px;
+    }
+
+    ul {
+      display: grid;
+      gap: 16px;
+    }
+
+    li {
+      display: flex;
+      gap: 8px;
+
+      &::marker {
+        display: none;
+      }
+
+      svg {
+        height: 20px;        
+        width: 20px;
+        flex-shrink: 0;   
+      }
+    }
+  }
+
+  &--why-me {
+    justify-content: center;
+    align-items: center;
+    background: var(--color-bege-1000);
+
+    text-align: center;
+
+    svg {
+      background: var(--color-bordo);
+      width: 80px;
+      height: 80px;
+      padding: 16px;
+      border-radius: 50%;
+    }
+  }
+}
+
+@include mobile {
+  .card {
+    padding: 32px 24px;
+  }
+
+  .certificados img {
+    width: 96px;
+    height: 96px;
+  }
+}

@@ -10,6 +10,21 @@ function e(mixed $valor, string $fallback = ''): string
   return htmlspecialchars($valor ?? $fallback, ENT_QUOTES, 'UTF-8');
 }
 
+/**
+ * Render Text
+ */
+function t(string $key): string
+{
+  $texts = $GLOBALS["texts"];
+  // $edit_mode = $GLOBALS["edit_mode"] ?? false;
+
+  $content = $texts[$key] ?? "";
+  // echo $content;
+  // if ($edit_mode) echo "<span data-edit='$key' data-text='$content'></span>";
+
+  return e($content);
+}
+
 function renderView(string $name, array $data = []): void
 {
   extract($data);

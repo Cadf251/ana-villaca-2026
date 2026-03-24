@@ -29,7 +29,7 @@ const paths = {
   distFonts: "public/fonts/",
   jquery: "resources/jquery/jquery-3.7.1.min.js",
   distJquery: "public/js/",
-  icons: "src/img/icons/*.svg"
+  icons: "resources/img/icons/*.svg"
 };
 
 // -------------------------
@@ -37,7 +37,7 @@ const paths = {
 // -------------------------
 function serve(done) {
   browserSync.init({
-    proxy: "http://localhost/empty_project/",
+    proxy: "http://localhost/ana-villaca-2026/",
     open: false,
     notify: false
   });

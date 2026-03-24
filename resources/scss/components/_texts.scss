@@ -1,30 +1,27 @@
 .titulo {
   &--1 {
-    font-size: 2em;
-    font-weight: 600;
+    font-size: 2.4rem;
+    font-weight: 500;
   }
 
-  &--2 {
+  &--2, &--3, &--4 {
     font-size: 1.75em;
-    font-weight: 600;
-  }
-
-  &--3 {
-    font-size: 1.5em;
-    font-weight: 600;
-  }
-
-  &--4 {
-    font-size: 1.25em;
-    font-weight: 600;
+    font-weight: 500;
+    font-family: var(--font-secondary);
   }
 }
 
 p {
-  font-weight: 300;
+  font-weight: 400;
 }
 
 strong, b {
-  font-weight: 600;
-  font-size: 1.2em;
+  font-weight: 500;
+  font-size: 1.35rem;
+}
+
+.separator {
+  width: 96px;
+  height: 4px;
+  background-color: var(--color-terracota);
 }

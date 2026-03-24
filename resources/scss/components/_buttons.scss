@@ -1,18 +1,51 @@
 @use "../base/util" as *;
-@use "../base/root";
 
 .btn {
   border: none;
-  padding: 12px 24px;
-  border-radius: 8px;
-  width: fit-content;
+  padding: 16px 32px;
+  border-radius: 4px;
+  gap: 8px;
+  display: flex;
+  justify-content: center;  width: fit-content;
+  min-width: 150px;
   transition: all .5s ease;
-  
+
+  background: var(--color-terracota);
+  color: var(--color-neutral-1000);
+
+  &--secondary {
+    background-color: var(--color-neutral-1000);
+    color: var(--color-neutral-100);
+  }
+
   // &:hover {
 
   // }
 
   // &:focus {
-    
+
   // }
+}
+
+
+.contact-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  a,
+  a:link,
+  a:visited {
+    text-decoration: none;
+    color: var(--color-neutral-1000);
+  }
+}
+
+.contact-link,
+.btn {
+  svg {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+  }
 }

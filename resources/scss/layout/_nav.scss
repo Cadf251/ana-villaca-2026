@@ -1,25 +1,57 @@
 @use "../base/util" as *;
 
-.nav {
-  width: 100%;
-  padding: 16px 5% 16px 5%;
-
+.nav, .footer {
   display: flex;
-  justify-content: space-between;
   align-items: center;
+  gap: 24px;
+  width: 100%;
 
-  & > * {
-    display: flex;
+  img {
+    height: 50px;
+    width: auto;
+  }
+}
+
+.nav {
+  padding: 16px 5% 16px 5%;
+  background-color: var(--color-bordo);
+  height: 80px;
+
+  justify-content: space-between;
+
+  position: fixed;
+  z-index: 900;
+  box-shadow: var(--color-bordo-dark) 3px 0 15px;
+  &__links {
     gap: 16px;
+    display: flex;
+    align-items: center;
+
+    a {
+      text-decoration: none;
+      color: var(--color-neutral-1000-surface);
+    }
+
+    a:last-child {
+      background: var(--color-terracota);
+      padding: 8px 20px;
+      border-radius: 4px;
+    }
   }
 
   &__bar {
     display: none;
   }
+}
 
-  img {
-    height: 50px;
-    width: auto;
+.footer {
+  background: var(--color-bordo-dark);
+  padding: 40px 78px;
+  
+  p {
+    width: 100%;
+      color: var(--color-neutral-1000-surface);
+    text-align: center;
   }
 }
 
@@ -47,5 +79,10 @@
       pointer-events: none;
       transition: opacity .5s ease;
     }
+  }
+
+  .footer {
+    flex-direction: column;
+    padding: 32px 16px;
   }
 }
